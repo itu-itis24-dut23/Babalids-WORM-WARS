@@ -1,9 +1,11 @@
-# BABALIDS
+# Kanca Arena
 
 Tarayıcıda çalışan, çok oyunculu 2D takım oyunu. Kancanı at, sallan, momentum kazan, haritayı patlatarak yık.
 Kurulum gerektirmez: arkadaşların bir bağlantıya tıklayıp oyuna girer.
 
 - **Kanca fiziği:** Kanca takıldığı yere seni çeker. Uzağa atarsan daha uzun süre hızlanırsın, yani daha hızlı uçarsın. İp gerildiğinde teğet hızın korunur, böylece sallanırsın. Kancadayken A/D ile sallanmayı büyütebilir, S ile ipi salabilirsin. Tuşu bırakınca kanca kopar ve momentumunla uçmaya devam edersin.
+- **Solucanlar:** Her oyuncu takım renginde, çizgili bir solucan. Gövdesi başını takip eder, yere yatar, havada sallanır.
+- **Yürüyerek kazma:** Toprağa doğru yürürsen (A/D, W yukarı, S aşağı) silah kullanmadan kendiliğinden tünel kazarsın. Kenardaki kayalar kazılmaz.
 - **Yıkılabilir harita:** Her mermi araziden parça koparır, patlayıcılar büyük çukurlar açar. Kancanın takıldığı yer patlarsa ip kopar.
 - **5 silah:** Plazma, Saçma, Roket, Bomba (seken), Raylı top. Roketle kendi ayağına ateş edip zıplayabilirsin.
 - **Silah yasaklama:** Lobi yöneticisi (odaya ilk giren) Esc menüsünden istediği silahları yasaklar. En az bir silah açık kalır.
@@ -14,10 +16,10 @@ Kurulum gerektirmez: arkadaşların bir bağlantıya tıklayıp oyuna girer.
 
 | Tuş | İş |
 | --- | --- |
-| A / D | yürü (havada da yön verir) |
-| W / Boşluk | zıpla |
+| A / D | yürü (havada da yön verir); toprağa doğru yürürsen kazar |
+| W / Boşluk | zıpla; duvara yaslanıp basılı tutarsan tırman; kancadayken ipe tırman (daha hızlı çeker); tavanı kazar |
+| S | aşağı kaz; kancadayken ipi sal |
 | Sağ tık veya Shift (basılı tut) | kanca |
-| S | kancadayken ipi sal |
 | Sol tık | ateş |
 | 1–5, tekerlek, Q / E | silah değiştir |
 | Tab | skor tablosu |
