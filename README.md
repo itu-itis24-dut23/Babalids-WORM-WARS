@@ -1,4 +1,4 @@
-# Kanca Arena
+# BABALIDS
 
 Tarayıcıda çalışan, çok oyunculu 2D takım oyunu. Kancanı at, sallan, momentum kazan, haritayı patlatarak yık.
 Kurulum gerektirmez: arkadaşların bir bağlantıya tıklayıp oyuna girer.
