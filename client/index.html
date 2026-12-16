@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kanca Arena</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='18' r='11' fill='%23ff7a45'/><path d='M16 2v8' stroke='%2345c8ff' stroke-width='3'/></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <!-- Giriş ekranı -->
+  <div id="join" class="screen">
+    <div class="card">
+      <h1>KANCA<span>ARENA</span></h1>
+      <p class="tag">Kancanı at, sallan, haritayı yık. Takım ölüm maçı, en fazla 12 kişi.</p>
+      <label>Adın<input id="nameInput" maxlength="16" autocomplete="off"></label>
+      <label>Oda kodu<input id="roomInput" maxlength="8" autocomplete="off"></label>
+      <button id="joinBtn">Oyuna gir</button>
+      <p class="hint">Arkadaşlarına aynı oda kodunu ver ya da oyundaki "Bağlantıyı kopyala" düğmesini kullan.</p>
+      <p id="joinError" class="error"></p>
+    </div>
+  </div>
+
+  <!-- Oyun arayüzü -->
+  <div id="hud" class="hidden">
+    <div id="topbar">
+      <div class="team t0"><span class="tname">Ateş</span><b id="score0">0</b></div>
+      <div id="clock">10:00<small id="limit">20 leşe kadar</small></div>
+      <div class="team t1"><b id="score1">0</b><span class="tname">Buz</span></div>
+    </div>
+    <div id="roomInfo">
+      <span>Oda <b id="roomCode"></b></span>
+      <button id="copyBtn">Bağlantıyı kopyala</button>
+      <span id="ping">– ms</span>
+    </div>
+    <div id="feed"></div>
+    <div id="hpWrap"><div id="hpBar"></div><span id="hpText">100</span></div>
+    <div id="weapons"></div>
+    <div id="chatLog"></div>
+    <input id="chatInput" class="hidden" maxlength="120" placeholder="Mesaj yaz, Enter ile gönder">
+    <div id="help">
+      <b>A/D</b> yürü · <b>W/Boşluk</b> zıpla · <b>Sağ tık / Shift</b> kanca (basılı tut) · <b>S</b> ipi sal ·
+      <b>Sol tık</b> ateş · <b>1–5 / tekerlek</b> silah · <b>Tab</b> skor · <b>Enter</b> sohbet · <b>Esc</b> menü · <b>H</b> gizle
+    </div>
+    <div id="banner" class="hidden"></div>
+    <div id="scoreboard" class="hidden"></div>
+    <div id="menu" class="hidden">
+      <div class="card">
+        <h2>Lobi ayarları</h2>
+        <p id="hostNote" class="hint"></p>
+        <h3>Silah yasakları</h3>
+        <div id="banList"></div>
+        <div class="row">
+          <label>Leş sınırı<input id="killLimit" type="number" min="1" max="200"></label>
+          <label>Süre (dk)<input id="timeLimit" type="number" min="1" max="60"></label>
+        </div>
+        <div class="row buttons">
+          <button id="applyBtn" class="host">Uygula</button>
+          <button id="restartBtn" class="host">Yeni tur</button>
+          <button id="shuffleBtn" class="host">Takımları karıştır</button>
+        </div>
+        <div class="row buttons">
+          <button id="teamBtn">Takım değiştir</button>
+          <button id="closeMenu">Kapat</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
